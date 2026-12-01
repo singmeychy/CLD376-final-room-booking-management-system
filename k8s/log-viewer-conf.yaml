@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: log-viewer-conf
+data:
+  default.conf: |
+    server {
+      listen 80;
+      location /logs/ {
+        alias /usr/share/nginx/html/logs/;
+        autoindex on;
+        default_type text/plain;
+      }
+    }

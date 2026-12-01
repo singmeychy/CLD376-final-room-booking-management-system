@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{baseUrl}}/reg/userregister"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"Admin\",\r
+
+    \    \"email\": \"admin@gmail.com\",\r
+
+    \    \"password\": \"admin123\",\r
+
+    \    \"phone\": 99999999,\r
+
+    \    \"role\": \"admin\"\r
+
+    }"
+order: 1000

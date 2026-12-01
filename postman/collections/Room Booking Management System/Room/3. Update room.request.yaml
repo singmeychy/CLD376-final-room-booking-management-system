@@ -12,4 +12,6 @@ body:
     }"
 auth:
   type: bearer
+  credentials:
+    token: "{{adminToken}}"
 order: 4000

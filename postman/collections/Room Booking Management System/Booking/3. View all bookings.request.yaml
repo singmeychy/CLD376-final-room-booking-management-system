@@ -1,4 +1,8 @@
 $kind: http-request
-url: ""
+url: "{{baseUrl}}/booking/allbookings"
 method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{adminToken}}"
 order: 3000

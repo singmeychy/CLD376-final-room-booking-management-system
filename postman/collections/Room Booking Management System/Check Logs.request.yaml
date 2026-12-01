@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{baseUrl}}/logs/"
+method: GET
+order: 3947

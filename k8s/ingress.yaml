@@ -50,3 +50,10 @@ spec:
             name: gateway
             port:
               number: 5000
+      - path: /logs                    
+        pathType: Prefix               
+        backend:                       
+          service:                     
+            name: booking-logs         
+            port:                      
+              number: 80   

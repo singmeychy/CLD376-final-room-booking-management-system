@@ -1,4 +1,8 @@
 $kind: http-request
-url: ""
+url: "{{baseUrl}}/payment/mypayments"
 method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{userToken}}"
 order: 1000

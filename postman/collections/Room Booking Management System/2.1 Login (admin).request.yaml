@@ -1,4 +1,15 @@
 $kind: http-request
 url: "{{baseUrl}}/auth/login"
 method: POST
+body:
+  type: json
+  content: "{ \r
+
+    \    \"email\": \"admin@gmail.com\", \r
+
+    \    \"password\": \"admin123\", \r
+
+    \    \"role\": \"admin\" \r
+
+    }"
 order: 3000

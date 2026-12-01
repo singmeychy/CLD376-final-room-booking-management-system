@@ -3,4 +3,6 @@ url: "{{baseUrl}}/room/viewroom/<room _id>"
 method: GET
 auth:
   type: bearer
+  credentials:
+    token: "{{userToken}}"
 order: 3000
